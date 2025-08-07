@@ -34,6 +34,7 @@ gltfLoader.load(
     '/models/Burger/burger.glb',
     (gltf) =>
     {
+        gltf.scene.position.set(0, 0, 0)
         scene.add(gltf.scene)
     }
 )
